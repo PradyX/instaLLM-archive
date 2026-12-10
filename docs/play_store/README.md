@@ -374,7 +374,7 @@ The `1.9.0+8` Play bundle, sideload APK and macOS DMG were built on
 GitHub release carries them, and the Linux archive stays at `1.8.0`. The
 `1.10.0+9` bundle, sideload APK, macOS DMG and Linux archive were built on
 10 December 2026 and published as GitHub release `v1.10.0`, which carries the
-`.aab` too.
+`.aab` too. That release is not submitted to Play.
 
 1. Add an in-app way to report offensive AI output, or record why the
    AI-generated content policy does not apply, before the production review.
